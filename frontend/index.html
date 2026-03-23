@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" id="favicon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jeugdhuis - 't Vraagteken</title>
+    <script>
+      // Stel de favicon in op basis van dark/light mode
+      function setFavicon() {
+        const favicon = document.getElementById('favicon');
+        const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        favicon.href = isDarkMode ? '/images/favicon-white.svg' : '/images/favicon.svg';
+      }
+
+      // Stel favicon in bij pagina load
+      setFavicon();
+
+      // Luister naar veranderingen in dark/light mode
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', setFavicon);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <footer class="h-20 bg-red-200 w-full">
+
+    </footer>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

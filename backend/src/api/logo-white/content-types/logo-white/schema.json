@@ -1,0 +1,23 @@
+{
+  "kind": "singleType",
+  "collectionName": "logo_whites",
+  "info": {
+    "singularName": "logo-white",
+    "pluralName": "logo-whites",
+    "displayName": "Logo White"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "koerrockcpaginas",
+  "info": {
+    "singularName": "koerrockcpagina",
+    "pluralName": "koerrockcpaginas",
+    "displayName": "KoerRock Pagina",
+    "description": "Content voor de over ons (KoerRock) pagina"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "headerVideo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "files",
+        "videos"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "kind": "collectionType",
+  "collectionName": "events",
+  "info": {
+    "singularName": "event",
+    "pluralName": "events",
+    "displayName": "Event"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "unique": false,
+      "configurable": true,
+      "maxLength": 255
+    },
+    "date": {
+      "type": "string",
+      "required": true,
+      "configurable": true,
+      "example": "Vrijdag 24 Jan"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "configurable": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "configurable": true
+    },
+    "location": {
+      "type": "string",
+      "required": true,
+      "configurable": true,
+      "maxLength": 255,
+      "default": "Jeugdhuis Tvraagteken"
+    },
+    "time": {
+      "type": "string",
+      "required": true,
+      "configurable": true,
+      "example": "20:00 - 02:00"
+    },
+    "extra": {
+      "type": "text",
+      "configurable": true
+    },
+    "publishedAt": {
+      "type": "datetime",
+      "configurable": false
+    },
+    "createdAt": {
+      "type": "datetime",
+      "configurable": false
+    },
+    "updatedAt": {
+      "type": "datetime",
+      "configurable": false
+    }
+  }
+}

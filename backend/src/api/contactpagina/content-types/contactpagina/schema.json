@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "contactpaginas",
+  "info": {
+    "singularName": "contactpagina",
+    "pluralName": "contactpaginas",
+    "displayName": "Contact Pagina",
+    "description": "Content voor de contact pagina"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "formTitle": {
+      "type": "string",
+      "maxLength": 255
+    }
+  }
+}

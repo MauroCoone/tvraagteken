@@ -1,0 +1,218 @@
+/* Custom styles for retro aesthetic */
+@layer components {
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-RegularItalic.woff') format('woff');
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-Semibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-SemiboldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-Wide.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-Super.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyRegular';
+    src: url('./assets/font/ObviouslyDemo-SuperItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+  }
+
+  /* Compressed fonts */
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-Compressed.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedItalic.woff') format('woff');
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedThin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedLight.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedLightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedMedium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedMediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedSemibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedSemiboldItalic.woff') format('woff');
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedBold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedBoldItalic.woff') format('woff');
+    font-weight: 700;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedBlack.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedBlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedSuper.woff') format('woff');
+    font-weight: 950;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'ObviouslyCompressed';
+    src: url('./assets/font/ObviouslyDemo-CompressedSuperItalic.woff') format('woff');
+    font-weight: 950;
+    font-style: italic;
+  }
+
+  /* Filmgrain effect */
+  #root {
+    position: relative;
+  }
+
+  #root::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+      repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.03) 0px,
+        rgba(0, 0, 0, 0.03) 1px,
+        transparent 1px,
+        transparent 2px
+      ),
+      repeating-linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.02) 0px,
+        rgba(0, 0, 0, 0.02) 1px,
+        transparent 1px,
+        transparent 2px
+      );
+    pointer-events: none;
+    z-index: 50;
+    mix-blend-mode: overlay;
+  }
+
+  /* Title styles with custom font */
+  h1, h2, h3, h4, h5, h6, .page-title {
+    font-family: 'ObviouslyCompressed', sans-serif;
+    text-transform: uppercase;
+    color: #000;
+    font-stretch: 190%;
+  }
+
+  /* Wide title variant */
+  .title-wide {
+    font-family: 'ObviouslyRegular', sans-serif;
+    font-weight: 500; /* This loads the Wide variant */
+  }
+  
+}

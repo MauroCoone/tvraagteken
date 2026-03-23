@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "galerijen",
+  "info": {
+    "singularName": "gallerij",
+    "pluralName": "galerijen",
+    "displayName": "Gallerij",
+    "description": "Foto gallerij voor de website"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}
